@@ -1,0 +1,87 @@
+{
+  "[Feynman] I.15.3t": {
+    "file": "01.npz",
+    "sha256_arrays": "2b7b00962429c0d134bad1f125bb51ac36b470d7f989076669f869d3c2113b4c",
+    "n_samples": 150
+  },
+  "[Feynman] I.26.2": {
+    "file": "02.npz",
+    "sha256_arrays": "815a60a5b4d8f46e00a84d839d8beae694ca68275d384e0a96862caf4c1b1234",
+    "n_samples": 150
+  },
+  "[Feynman] I.39.1": {
+    "file": "03.npz",
+    "sha256_arrays": "4ce8e2e0bea83bc7741c4f79b890789ae5dc043e4752aec562dbadb6b19c1f48",
+    "n_samples": 150
+  },
+  "[Feynman] II.35.21": {
+    "file": "04.npz",
+    "sha256_arrays": "552d1c4a1052b909310813249825f5fe2d4431d09c6103d03708e0429bc43e75",
+    "n_samples": 150
+  },
+  "[Feynman] I.12.2": {
+    "file": "05.npz",
+    "sha256_arrays": "7044a6ddec29ae6a1ae58ee2182167472dbd589459c8549ad522a9ddd05bdd7d",
+    "n_samples": 150
+  },
+  "[Feynman] I.12.4": {
+    "file": "06.npz",
+    "sha256_arrays": "9e1949d4364088af51e6040a1415f5a21957ead853429f32a80f1c9cfd81945c",
+    "n_samples": 150
+  },
+  "[ODE] Logistic Growth": {
+    "file": "07.npz",
+    "sha256_arrays": "273d90679aa39a94e68ac6d32ac0b4db416a3cf19f4058bf8d72021003b90116",
+    "n_samples": 150
+  },
+  "[ODE] Van der Pol": {
+    "file": "08.npz",
+    "sha256_arrays": "3e2272516c649defbaf926745bb5973acb7c6b20d9e700d92bb02369efe633d9",
+    "n_samples": 150
+  },
+  "[ODE] Damped Oscillator": {
+    "file": "09.npz",
+    "sha256_arrays": "c7199f6a150fb146fefbb3b9e4ef32402df95bf73a179d7cbe6c15a2a23dce16",
+    "n_samples": 150
+  },
+  "[ODE] Lotka-Volterra": {
+    "file": "10.npz",
+    "sha256_arrays": "c893390cef10978e4a5727e4b86c186fc7af0d006b0dd1e12a66549f659d2bd2",
+    "n_samples": 150
+  },
+  "[T1] Exp-Relax (High Noise)": {
+    "file": "11.npz",
+    "sha256_arrays": "7f9bbe2e00f2623a27a60fa5aee0e34e864576573eebf0b5a7763263714208ca",
+    "n_samples": 150
+  },
+  "[T1] Nguyen-7": {
+    "file": "12.npz",
+    "sha256_arrays": "5863d90daeb27a4ce233aab1c3aa2dfe36f0700a5af72178ce6c843731d75bc9",
+    "n_samples": 150
+  },
+  "[T1] Rational Poly": {
+    "file": "13.npz",
+    "sha256_arrays": "aa40682bfa927a2cccc256a33e48af6bf275ce65711ccbda29b4d57bd0d5072e",
+    "n_samples": 150
+  },
+  "[T2] Relativistic": {
+    "file": "14.npz",
+    "sha256_arrays": "7d15e05340e59262c952476360823d368c4ade6928f6b78e7419d5bef634c5e4",
+    "n_samples": 150
+  },
+  "[T2] Blackbody": {
+    "file": "15.npz",
+    "sha256_arrays": "67b4c5fb3eeb79edfda641ebb43a6f086a8147f0e85a6ba22582f74089414d88",
+    "n_samples": 150
+  },
+  "[T3] NASA Battery Aging": {
+    "file": "16.npz",
+    "sha256_arrays": "12fb783b0128f2ddc5531619d5ff2626b7b3acb072c2f73b11b15bb1dcd39677",
+    "n_samples": 150
+  },
+  "[T3] CMSX-6 Creep": {
+    "file": "17.npz",
+    "sha256_arrays": "e0b448c520688af1203244f5f83a63d9b3758a4082ee931c28b07e92b212ae71",
+    "n_samples": 150
+  }
+}

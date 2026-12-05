@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article."
+type: software
+title: U-ESDT
+version: 0.1.0
+authors:
+  - family-names: Li
+    given-names: Dongtai
+  - family-names: Zhang
+    given-names: Jie
+repository-code: https://github.com/arrebol-lab/U-ESDT
+license: MIT
+preferred-citation:
+  type: article
+  title: "Purely Discrete Symbolic Regression: EML Signal Decomposition via MCTS and Basin-Hopping"
+  authors:
+    - family-names: Li
+      given-names: Dongtai
+    - family-names: Zhang
+      given-names: Jie
+  journal: IEEE Transactions on Evolutionary Computation

@@ -218,3 +218,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# macOS filesystem metadata
+.DS_Store
+._*
+
+# Local editor state and environment configuration
+/.idea/
+/.vscode/
+/.direnv/
+.env.*
+!.env.example
+!.env.*.example
+
+# Benchmark outputs. Frozen inputs and reference results are versioned separately.
+/benchmarks/results/

@@ -4,7 +4,7 @@ Official Python implementation of the **Ultimate EML Symbolic Decomposition Tran
 
 > **Purely Discrete Symbolic Regression: EML Signal Decomposition via MCTS and Basin-Hopping**
 >
-> Dongtai Li and Jie Zhang. Accepted for publication in *IEEE Transactions on Evolutionary Computation*.
+> Dongtai Li and Jie Zhang. *IEEE Transactions on Evolutionary Computation*, 2026 ([DOI: 10.1109/TEVC.2026.3761813](https://doi.org/10.1109/TEVC.2026.3761813)).
 
 U-ESDT searches expression trees built from the Exp-Minus-Log (EML) operator. Monte Carlo Tree Search selects the discrete tree structure, Basin-Hopping with L-BFGS-B fits the continuous parameters, and ridge regression estimates the affine output layer. The default search uses 32 objective evaluations per rollout and reserves 20% of the overall budget for final refinement. A Hann-window overlap-add interface fits local equations to time-varying signals.
 
@@ -82,12 +82,12 @@ The tests cover deterministic seeded fits, the evaluation budget, prediction thr
 [CITATION.cff](CITATION.cff) contains citation metadata for the software and article.
 
 ```bibtex
-@article{li2026uesdt,
-  title   = {Purely Discrete Symbolic Regression: {EML} Signal Decomposition via {MCTS} and Basin-Hopping},
-  author  = {Li, Dongtai and Zhang, Jie},
-  journal = {IEEE Transactions on Evolutionary Computation},
-  year    = {2026},
-  note    = {Accepted for publication}
+@ARTICLE{li2026uesdt,
+  author={Li, Dongtai and Zhang, Jie},
+  journal={IEEE Transactions on Evolutionary Computation}, 
+  title={Purely Discrete Symbolic Regression: EML Signal Decomposition via MCTS and Basin-Hopping}, 
+  year={2026},
+  doi={10.1109/TEVC.2026.3761813}
 }
 ```
 
